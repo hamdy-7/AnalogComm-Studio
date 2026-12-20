@@ -1,0 +1,91 @@
+@import 'katex/dist/katex.min.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    background-color: #090d16;
+    color: #e2e8f0;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+
+  /* Custom precision dark range slider */
+  input[type='range'].studio-slider {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 100%;
+    height: 6px;
+    border-radius: 9999px;
+    background: #1e293b;
+    outline: none;
+    cursor: pointer;
+  }
+
+  input[type='range'].studio-slider::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 15px;
+    height: 15px;
+    border-radius: 9999px;
+    background: #22d3ee;
+    border: 2px solid #090d16;
+    box-shadow: 0 0 0 2px rgba(34, 211, 238, 0.3);
+    transition: transform 120ms ease, box-shadow 120ms ease;
+  }
+
+  input[type='range'].studio-slider::-webkit-slider-thumb:hover {
+    transform: scale(1.12);
+    box-shadow: 0 0 0 4px rgba(34, 211, 238, 0.35);
+  }
+
+  input[type='range'].studio-slider.slider-amber::-webkit-slider-thumb {
+    background: #f59e0b;
+    box-shadow: 0 0 0 2px rgba(245, 158, 11, 0.3);
+  }
+
+  input[type='range'].studio-slider.slider-rose::-webkit-slider-thumb {
+    background: #f43f5e;
+    box-shadow: 0 0 0 2px rgba(244, 63, 94, 0.35);
+  }
+
+  input[type='range'].studio-slider.slider-emerald::-webkit-slider-thumb {
+    background: #10b981;
+    box-shadow: 0 0 0 2px rgba(16, 185, 129, 0.3);
+  }
+}
+
+/* Subtle KaTeX dark-mode tuning */
+.katex {
+  font-size: 0.86em;
+  color: #f1f5f9;
+}
+
+.katex-display {
+  margin: 0.4rem 0 !important;
+  max-width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding-bottom: 4px;
+}
+
+.katex-display > .katex {
+  display: inline-block;
+}
+
+/* Thin custom scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #0b101b;
+}
+::-webkit-scrollbar-thumb {
+  background: #26344d;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #384c6f;
+}

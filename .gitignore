@@ -1,0 +1,27 @@
+# Dependencies and build output
+node_modules/
+dist/
+*.tsbuildinfo
+coverage/
+
+# Course material and report drafts (copyrighted / private)
+report/
+lectures/
+*.pdf
+*.pptx
+*.docx
+
+# Secrets and API keys
+.env
+.env.*
+*.pem
+*.key
+secrets/
+
+
+# OS and logs
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+npm-debug.log*
